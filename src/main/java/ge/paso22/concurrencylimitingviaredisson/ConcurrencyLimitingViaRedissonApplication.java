@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class ConcurrencyLimitingViaRedissonApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ConcurrencyLimitingViaRedissonApplication.class, args);
-	}
-
+  public static void main(String[] args) {
+    SpringApplication.run(ConcurrencyLimitingViaRedissonApplication.class, args);
+  }
 }
